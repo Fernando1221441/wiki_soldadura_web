@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Favoritos - WikiSoldadura
+    </title>
+
+    <link rel="stylesheet"
+          href="CSS JUANITO/favoritos.css">
+</head>
+
+<body>
+
+<header id="headerPrincipal">
+
+    <div id="logoContainer">
+
+        <h1 id="logoTitulo">
+            WikiSoldadura
+        </h1>
+
+    </div>
+
+    <nav id="menuPrincipal">
+
+        <a href="index.html">
+            <button id="btnInicio">
+                Inicio
+            </button>
+        </a>
+
+        <a href="articulos.html">
+            <button id="btnArticulos">
+                Artículos
+            </button>
+        </a>
+
+        <a href="crearArticulo.html">
+            <button id="btnCrearArticulo">
+                Crear Artículo
+            </button>
+        </a>
+
+        <a href="perfil.html">
+            <button id="btnPerfil">
+                Mi Perfil
+            </button>
+        </a>
+
+        <button
+            id="btnAdmin"
+            style="display:none;">
+            Administración
+        </button>
+
+        <button id="btnCerrarSesion">
+            Cerrar Sesión
+        </button>
+
+    </nav>
+
+</header>
+
+<section id="bannerFavoritos">
+
+    <h2 id="tituloFavoritos">
+        Mis Favoritos
+    </h2>
+
+    <p id="descripcionFavoritos">
+        Guarda artículos importantes para
+        consultarlos rápidamente cuando los necesites.
+    </p>
+
+</section>
+
+<section id="busquedaFavoritos">
+
+    <input
+        type="text"
+        id="buscadorFavoritos"
+        placeholder="Buscar en favoritos..."
+    >
+
+    <button id="btnBuscarFavorito">
+        Buscar
+    </button>
+
+</section>
+
+<section id="contenedorFavoritos">
+
+    <!-- JS INSERTA FAVORITOS -->
+
+</section>
+
+<footer id="footerPrincipal">
+
+    <p>
+        WikiSoldadura © 2026
+    </p>
+
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/favoritos.js"></script>
+
+</body>
+</html>

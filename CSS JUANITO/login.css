@@ -1,0 +1,208 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#111827;
+
+    font-family:Segoe UI,sans-serif;
+
+    color:white;
+}
+
+#contenedorLogin{
+
+    width:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+}
+
+#panelLogin{
+
+    width:900px;
+
+    max-width:95%;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    background:#1f2937;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 0 30px rgba(0,0,0,.4);
+}
+
+#logoArea{
+
+    background:linear-gradient(
+    135deg,
+    #f97316,
+    #ea580c);
+
+    padding:60px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+#tituloLogin{
+
+    font-size:42px;
+
+    margin-bottom:20px;
+}
+
+#subtituloLogin{
+
+    font-size:18px;
+
+    line-height:1.7;
+}
+
+#formularioLogin{
+
+    padding:50px;
+
+    display:flex;
+    flex-direction:column;
+}
+
+#tituloFormulario{
+
+    margin-bottom:30px;
+
+    text-align:center;
+
+    font-size:30px;
+}
+
+#formularioLogin label{
+
+    margin-top:15px;
+    margin-bottom:8px;
+
+    color:#d1d5db;
+}
+
+#correo,
+#password{
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#374151;
+
+    color:white;
+
+    font-size:15px;
+}
+
+#correo:focus,
+#password:focus{
+
+    outline:2px solid #f97316;
+}
+
+#btnLogin{
+
+    margin-top:30px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#f97316;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+#btnLogin:hover{
+
+    transform:scale(1.03);
+
+    background:#ea580c;
+}
+
+#mensajeLogin{
+
+    min-height:30px;
+
+    margin-top:20px;
+
+    text-align:center;
+
+    font-weight:bold;
+}
+
+#extrasLogin{
+
+    margin-top:30px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:10px;
+
+    align-items:center;
+}
+
+#btnIrRegistro{
+
+    background:none;
+
+    border:none;
+
+    color:#f97316;
+
+    cursor:pointer;
+
+    font-weight:bold;
+}
+
+#btnIrRegistro:hover{
+
+    text-decoration:underline;
+}
+
+@media(max-width:800px){
+
+    #panelLogin{
+
+        grid-template-columns:1fr;
+    }
+
+    #logoArea{
+
+        text-align:center;
+    }
+}

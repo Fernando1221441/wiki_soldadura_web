@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Artículos - WikiSoldadura
+    </title>
+
+        <link rel="stylesheet"
+             href="CSS JUANITO/articulos.css">
+</head>
+
+<body>
+
+<header id="headerPrincipal">
+
+    <div id="logoArea">
+
+        <h1 id="logoTitulo">
+            WikiSoldadura
+        </h1>
+
+        <span id="logoSubtitulo">
+            Biblioteca Técnica de Soldadura
+        </span>
+
+    </div>
+
+    <nav id="menuPrincipal">
+
+        <a href="index.html">
+            <button id="btnInicio">
+                Inicio
+            </button>
+        </a>
+
+        <a href="crearArticulo.html">
+            <button id="btnCrearArticulo">
+                Crear Artículo
+            </button>
+        </a>
+
+        <a href="favoritos.html">
+            <button id="btnFavoritos">
+                Favoritos
+            </button>
+        </a>
+
+        <a href="perfil.html">
+            <button id="btnPerfil">
+                Mi Perfil
+            </button>
+        </a>
+
+        <button
+            id="btnAdmin"
+            style="display:none;">
+            Administración
+        </button>
+
+        <button id="btnCerrarSesion">
+            Cerrar Sesión
+        </button>
+
+    </nav>
+
+</header>
+
+<section id="bannerPrincipal">
+
+    <h2 id="tituloPagina">
+        Artículos Técnicos
+    </h2>
+
+    <p id="descripcionPagina">
+
+        Explora procedimientos, técnicas y conocimientos
+        especializados sobre soldadura industrial.
+
+    </p>
+
+</section>
+
+<section id="busquedaContainer">
+
+    <input
+        type="text"
+        id="buscador"
+        placeholder="Buscar artículos..."
+    >
+
+    <button id="btnBuscar">
+        Buscar
+    </button>
+
+</section>
+
+<div id="resultadoBusqueda"></div>
+
+<section id="filtrosContainer">
+
+    <button
+        class="filtroCategoria"
+        id="catTodos">
+
+        Todos
+
+    </button>
+
+    <button
+        class="filtroCategoria"
+        id="catSMAW">
+
+        SMAW
+
+    </button>
+
+    <button
+        class="filtroCategoria"
+        id="catMIG">
+
+        MIG
+
+    </button>
+
+    <button
+        class="filtroCategoria"
+        id="catTIG">
+
+        TIG
+
+    </button>
+
+    <button
+        class="filtroCategoria"
+        id="catSeguridad">
+
+        Seguridad
+
+    </button>
+
+</section>
+
+<div id="cargandoArticulos">
+
+    Cargando artículos...
+
+</div>
+
+<section id="articulosContainer">
+
+    <!--
+        JS INSERTARÁ:
+
+        <article class="articuloCard">
+
+            <h3>
+                Introducción a TIG
+            </h3>
+
+            <p>
+                Descripción...
+            </p>
+
+            <button>
+                Ver Artículo
+            </button>
+
+        </article>
+    -->
+
+</section>
+
+<div id="mensajeArticulos"></div>
+
+<footer id="footerPrincipal">
+
+    <p>
+
+        WikiSoldadura © 2026
+
+    </p>
+
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/articulos.js"></script>
+
+</body>
+</html>

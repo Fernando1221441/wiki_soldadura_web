@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Mi Perfil - WikiSoldadura
+    </title>
+
+    <link rel="stylesheet"
+          href="CSS JUANITO\perfil.css">
+
+</head>
+
+<body>
+
+<header id="headerPrincipal">
+
+    <div id="logoContainer">
+
+        <h1 id="logoTitulo">
+            WikiSoldadura
+        </h1>
+
+    </div>
+
+    <nav id="menuPrincipal">
+
+        <a href="index.html">
+            <button id="btnInicio">
+                Inicio
+            </button>
+        </a>
+
+        <a href="crearArticulo.html">
+            <button id="btnCrearArticulo">
+                Crear Artículo
+            </button>
+        </a>
+
+        <a href="favoritos.html">
+            <button id="btnFavoritosMenu">
+                Favoritos
+            </button>
+        </a>
+
+        <button
+            id="btnAdmin"
+            style="display:none;">
+            Administración
+        </button>
+
+        <button id="btnCerrarSesion">
+            Cerrar Sesión
+        </button>
+
+    </nav>
+
+</header>
+
+<main id="contenedorPerfil">
+
+    <section id="panelPerfil">
+
+        <div id="perfilHeader">
+
+            <div id="avatarUsuario">
+
+                👨‍🏭
+
+            </div>
+
+            <div id="datosUsuario">
+
+                <h2 id="nombreUsuario">
+
+                    Cargando...
+
+                </h2>
+
+                <span id="correoUsuario">
+
+                    correo@ejemplo.com
+
+                </span>
+
+                <span id="rolUsuario">
+
+                    Usuario
+
+                </span>
+
+            </div>
+
+        </div>
+
+        <div id="accionesRapidas">
+
+            <button id="btnMisArticulos">
+
+                Mis Artículos
+
+            </button>
+
+            <button id="btnFavoritosRapido">
+
+                Favoritos
+
+            </button>
+
+            <button id="btnNuevoArticulo">
+
+                Crear Artículo
+
+            </button>
+
+        </div>
+
+        <div id="mensajePerfil"></div>
+
+    </section>
+
+    <section id="estadisticasSection">
+
+        <h2 class="tituloSeccion">
+
+            Resumen de Actividad
+
+        </h2>
+
+        <div id="estadisticasGrid">
+
+            <div class="estadisticaCard">
+
+                <span
+                    class="numeroEstadistica"
+                    id="totalArticulos">
+
+                    0
+
+                </span>
+
+                <span class="textoEstadistica">
+
+                    Artículos
+
+                </span>
+
+            </div>
+
+            <div class="estadisticaCard">
+
+                <span
+                    class="numeroEstadistica"
+                    id="totalComentarios">
+
+                    0
+
+                </span>
+
+                <span class="textoEstadistica">
+
+                    Comentarios
+
+                </span>
+
+            </div>
+
+            <div class="estadisticaCard">
+
+                <span
+                    class="numeroEstadistica"
+                    id="totalFavoritos">
+
+                    0
+
+                </span>
+
+                <span class="textoEstadistica">
+
+                    Favoritos
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="misArticulosSection">
+
+        <h2 class="tituloSeccion">
+
+            Mis Publicaciones
+
+        </h2>
+
+        <div id="listaMisArticulos">
+
+            <!--
+                JS INSERTARÁ:
+
+                <div class="articuloPerfil">
+
+                    <h3>
+                        Introducción a TIG
+                    </h3>
+
+                    <span class="estadoPendiente">
+                        Pendiente
+                    </span>
+
+                </div>
+            -->
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer id="footerPrincipal">
+
+    <p>
+
+        WikiSoldadura © 2026
+
+    </p>
+
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/perfil.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        WikiSoldadura
+    </title>
+
+    <link rel="stylesheet"
+          href="CSS JUANITO\index.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header id="headerPrincipal">
+
+        <div id="logoContainer">
+
+            <h1 id="logoTexto">
+                WikiSoldadura
+            </h1>
+
+            <span id="logoSubtitulo">
+                Enciclopedia Técnica de Soldadura
+            </span>
+
+        </div>
+
+        <nav id="menuPrincipal">
+
+            <a href="index.html">
+                <button id="btnInicio">
+                    Inicio
+                </button>
+            </a>
+
+            <a href="articulos.html">
+                <button id="btnArticulos">
+                    Artículos
+                </button>
+            </a>
+
+            <a href="favoritos.html">
+                <button id="btnFavoritos">
+                    Favoritos
+                </button>
+            </a>
+
+            <a href="perfil.html">
+                <button id="btnPerfil">
+                    Mi Perfil
+                </button>
+            </a>
+
+            <button
+                id="btnAdmin"
+                style="display:none;">
+                Administración
+            </button>
+
+            <button
+                id="btnLogin"
+                style="display:none;">
+                Iniciar Sesión
+            </button>
+
+            <button
+                id="btnRegistro"
+                style="display:none;">
+                Registrarse
+            </button>
+
+            <button
+                id="btnCerrarSesion"
+                style="display:none;">
+                Cerrar Sesión
+            </button>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section id="heroSection">
+
+        <div id="heroContenido">
+
+            <h2 id="heroTitulo">
+
+                Aprende Soldadura Profesional
+
+            </h2>
+
+            <p id="heroDescripcion">
+
+                Explora artículos técnicos sobre
+                soldadura SMAW, MIG, TIG,
+                Flux Core, seguridad industrial
+                y procedimientos certificados.
+
+            </p>
+
+            <button id="btnExplorar">
+
+                Explorar Artículos
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- BUSCADOR -->
+
+    <section id="buscadorSection">
+
+        <h2 id="tituloBuscador">
+
+            Buscar Información
+
+        </h2>
+
+        <input
+            type="text"
+            id="buscador"
+            placeholder="Buscar artículos..."
+        >
+
+        <button id="btnBuscar">
+
+            Buscar
+
+        </button>
+
+        <div id="resultadoBusqueda"></div>
+
+    </section>
+
+    <!-- CATEGORÍAS -->
+
+    <section id="categoriasSection">
+
+        <h2 class="tituloSeccion">
+
+            Categorías Destacadas
+
+        </h2>
+
+        <div id="contenedorCategorias">
+
+            <div
+                class="categoriaCard"
+                id="catSMAW"
+                data-categoria="1">
+
+                <h3>SMAW</h3>
+
+                <p>
+                    Soldadura por electrodo revestido.
+                </p>
+
+            </div>
+
+            <div
+                class="categoriaCard"
+                id="catMIG"
+                data-categoria="2">
+
+                <h3>MIG</h3>
+
+                <p>
+                    Soldadura con gas protector.
+                </p>
+
+            </div>
+
+            <div
+                class="categoriaCard"
+                id="catTIG"
+                data-categoria="3">
+
+                <h3>TIG</h3>
+
+                <p>
+                    Alta precisión y acabados.
+                </p>
+
+            </div>
+
+            <div
+                class="categoriaCard"
+                id="catSeguridad"
+                data-categoria="4">
+
+                <h3>Seguridad</h3>
+
+                <p>
+                    Normas y protección industrial.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ARTÍCULOS DESTACADOS -->
+
+    <section id="articulosSection">
+
+        <h2 class="tituloSeccion">
+
+            Artículos Destacados
+
+        </h2>
+
+        <div id="contenedorArticulos">
+
+            <!--
+            JS INSERTARÁ AQUÍ LOS ARTÍCULOS
+
+            Ejemplo:
+
+            <div class="articuloCard">
+
+                <h3>
+                    Introducción a TIG
+                </h3>
+
+                <p>
+                    Resumen...
+                </p>
+
+            </div>
+            -->
+
+        </div>
+
+    </section>
+
+    <!-- INFORMACIÓN -->
+
+    <section id="informacionSection">
+
+        <div class="infoBox">
+
+            <h2>
+
+                ¿Qué es WikiSoldadura?
+
+            </h2>
+
+            <p>
+
+                WikiSoldadura es una plataforma
+                colaborativa especializada en
+                procesos de soldadura,
+                procedimientos industriales,
+                seguridad laboral y difusión
+                de conocimientos técnicos.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer id="footerPrincipal">
+
+        <div id="footerContenido">
+
+            <h3>
+
+                WikiSoldadura
+
+            </h3>
+
+            <p>
+
+                Proyecto ASP.NET Core Web API
+
+            </p>
+
+            <p>
+
+                © 2026 Todos los derechos reservados
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- SCRIPTS -->
+
+    <script src="js/config.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/index.js"></script>
+
+</body>
+
+</html>

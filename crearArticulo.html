@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Crear Artículo - WikiSoldadura
+    </title>
+
+    <link rel="stylesheet"
+          href="CSS JUANITO\crearArticulo.css">
+
+</head>
+
+<body>
+
+<header id="headerPrincipal">
+
+    <div id="logoContainer">
+
+        <h1 id="logoTitulo">
+
+            WikiSoldadura
+
+        </h1>
+
+    </div>
+
+    <nav id="menuPrincipal">
+
+        <a href="index.html">
+            <button id="btnInicio">
+                Inicio
+            </button>
+        </a>
+
+        <a href="articulos.html">
+            <button id="btnArticulos">
+                Artículos
+            </button>
+        </a>
+
+        <a href="favoritos.html">
+            <button id="btnFavoritos">
+                Favoritos
+            </button>
+        </a>
+
+        <a href="perfil.html">
+            <button id="btnPerfil">
+                Mi Perfil
+            </button>
+        </a>
+
+        <button
+            id="btnAdmin"
+            style="display:none;">
+            Administración
+        </button>
+
+        <button id="btnCerrarSesion">
+            Cerrar Sesión
+        </button>
+
+    </nav>
+
+</header>
+
+<main id="contenedorPrincipal">
+
+    <section id="panelCrearArticulo">
+
+        <h2 id="tituloPagina">
+
+            Crear Nuevo Artículo
+
+        </h2>
+
+        <p id="descripcionPagina">
+
+            Comparte tus conocimientos técnicos
+            con toda la comunidad WikiSoldadura.
+
+        </p>
+
+        <!-- ID para futuras ediciones -->
+
+        <input
+            type="hidden"
+            id="articuloId">
+
+        <!-- TITULO -->
+
+        <div class="grupoCampo">
+
+            <label for="titulo">
+
+                Título del Artículo
+
+            </label>
+
+            <input
+                type="text"
+                id="titulo"
+                maxlength="200"
+                placeholder="Ejemplo: Introducción a la Soldadura TIG">
+
+        </div>
+
+        <!-- CATEGORIA -->
+
+        <div class="grupoCampo">
+
+            <label for="categoria">
+
+                Categoría
+
+            </label>
+
+            <select id="categoria">
+
+                <option value="">
+                    Seleccione una categoría
+                </option>
+
+                <option value="1">
+                    SMAW
+                </option>
+
+                <option value="2">
+                    MIG
+                </option>
+
+                <option value="3">
+                    TIG
+                </option>
+
+                <option value="4">
+                    Seguridad
+                </option>
+
+            </select>
+
+        </div>
+
+        <!-- CONTENIDO -->
+
+        <div class="grupoCampo">
+
+            <label for="contenido">
+
+                Contenido
+
+            </label>
+
+            <textarea
+                id="contenido"
+                rows="18"
+                placeholder="Escribe aquí el contenido completo del artículo..."
+            ></textarea>
+
+        </div>
+
+        <!-- ESTADO -->
+
+        <div class="grupoCampo">
+
+            <label>
+
+                Estado de Publicación
+
+            </label>
+
+            <input
+                type="text"
+                id="estadoArticulo"
+                value="Pendiente de aprobación"
+                readonly>
+
+        </div>
+
+        <!-- INFORMACION -->
+
+        <div id="informacionModeracion">
+
+            <p>
+
+                Todos los artículos enviados serán
+                revisados por el equipo de administración
+                antes de hacerse públicos.
+
+            </p>
+
+        </div>
+
+        <!-- ACCIONES -->
+
+        <div id="acciones">
+
+            <button id="btnPublicar">
+
+                Enviar para Revisión
+
+            </button>
+
+            <button id="btnGuardarBorrador">
+
+                Guardar Borrador
+
+            </button>
+
+            <button id="btnLimpiar">
+
+                Limpiar Formulario
+
+            </button>
+
+        </div>
+
+        <!-- MENSAJES -->
+
+        <div id="mensajePublicacion"></div>
+
+    </section>
+
+</main>
+
+<footer id="footerPrincipal">
+
+    <p>
+
+        WikiSoldadura © 2026
+
+    </p>
+
+</footer>
+
+<!-- SCRIPTS -->
+
+<script src="js/config.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/crearArticulo.js"></script>
+
+</body>
+
+</html>

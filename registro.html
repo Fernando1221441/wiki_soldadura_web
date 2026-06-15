@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - WikiSoldadura</title>
+    <link rel="stylesheet" href="CSS JUANITO\registro.css">
+</head>
+<body>
+
+<div id="contenedorRegistro">
+
+    <div id="panelRegistro">
+
+        <div id="infoRegistro">
+
+            <h1 id="tituloWiki">
+                WikiSoldadura
+            </h1>
+
+            <p id="descripcionWiki">
+
+                Únete a la comunidad técnica de soldadura.
+
+                Publica artículos, comparte conocimientos,
+                comenta procedimientos y guarda tus
+                contenidos favoritos.
+
+            </p>
+
+        </div>
+
+        <div id="formularioRegistro">
+
+            <h2 id="tituloRegistro">
+                Crear Cuenta
+            </h2>
+
+            <label for="nombre">
+                Nombre Completo
+            </label>
+
+            <input
+                type="text"
+                id="nombre"
+                placeholder="Ingresa tu nombre"
+            >
+
+            <label for="correo">
+                Correo Electrónico
+            </label>
+
+            <input
+                type="email"
+                id="correo"
+                placeholder="ejemplo@correo.com"
+            >
+
+            <label for="password">
+                Contraseña
+            </label>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="********"
+            >
+
+            <button id="btnRegistro">
+                Registrarme
+            </button>
+
+            <div id="mensajeRegistro"></div>
+
+            <div id="contenedorLogin">
+
+                <span>
+                    ¿Ya tienes una cuenta?
+                </span>
+                <a href="login.html">
+                <button id="btnIrLogin">
+                    Iniciar Sesión
+                </button></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/registro.js"></script>
+
+</body>
+</html>

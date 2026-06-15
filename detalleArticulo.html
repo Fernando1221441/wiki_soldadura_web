@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Artículo - WikiSoldadura
+    </title>
+
+    <link rel="stylesheet"
+          href="CSS JUANITO\detalleArticulo.css">
+
+</head>
+
+<body>
+
+<header id="headerPrincipal">
+
+    <h1 id="logoWiki">
+
+        WikiSoldadura
+
+    </h1>
+
+    <nav id="menuPrincipal">
+
+        <a href="index.html">
+            <button id="btnInicio">
+                Inicio
+            </button>
+        </a>
+
+        <a href="favoritos.html">
+            <button id="btnFavoritos">
+                Favoritos
+            </button>
+        </a>
+
+        <a href="perfil.html">
+            <button id="btnPerfil">
+                Mi Perfil
+            </button>
+        </a>
+
+        <button
+            id="btnAdmin"
+            style="display:none;">
+            Administración
+        </button>
+
+        <button id="btnCerrarSesion">
+            Cerrar Sesión
+        </button>
+
+    </nav>
+
+</header>
+
+<input
+    type="hidden"
+    id="articuloId">
+
+<main id="contenedorArticulo">
+
+    <section id="articuloPrincipal">
+
+        <span id="categoriaArticulo">
+
+            TIG
+
+        </span>
+
+        <h1 id="tituloArticulo">
+
+            Cargando artículo...
+
+        </h1>
+
+        <div id="datosArticulo">
+
+            <span id="autorArticulo">
+
+                Autor
+
+            </span>
+
+            <span id="fechaArticulo">
+
+                2026
+
+            </span>
+
+            <span
+                id="estadoArticulo"
+                class="estadoPendiente">
+
+                Pendiente
+
+            </span>
+
+        </div>
+
+        <div id="contenidoArticulo">
+
+            Contenido del artículo...
+
+        </div>
+
+        <div id="accionesArticulo">
+
+            <button id="btnFavorito">
+
+                ❤ Favorito
+
+            </button>
+
+            <span id="estadoFavorito">
+
+                No guardado
+
+            </span>
+
+            <button
+                id="btnEditar"
+                style="display:none;">
+
+                Editar
+
+            </button>
+
+            <button
+                id="btnEliminar"
+                style="display:none;">
+
+                Eliminar
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <section id="comentariosSection">
+
+        <h2 id="tituloComentarios">
+
+            Comentarios
+
+        </h2>
+
+        <div id="listaComentarios">
+
+            <!--
+            JS INSERTARÁ:
+
+            <div class="comentario">
+
+                <strong>
+                    Usuario
+                </strong>
+
+                <p>
+                    Comentario...
+                </p>
+
+            </div>
+            -->
+
+        </div>
+
+        <div id="nuevoComentario">
+
+            <textarea
+                id="contenidoComentario"
+                placeholder="Escribe tu comentario..."
+            ></textarea>
+
+            <button id="btnComentar">
+
+                Publicar Comentario
+
+            </button>
+
+        </div>
+
+        <div id="mensajeComentario"></div>
+
+    </section>
+
+</main>
+
+<footer id="footerPrincipal">
+
+    WikiSoldadura © 2026
+
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/articulo.js"></script>
+
+</body>
+
+</html>

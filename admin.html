@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Panel Administrador - WikiSoldadura
+    </title>
+
+    <link rel="stylesheet"
+          href="CSS JUANITO/admin.css">
+
+</head>
+
+<body>
+
+<header id="headerPrincipal">
+
+    <div id="logoContainer">
+
+        <h1 id="logoTitulo">
+            WikiSoldadura
+        </h1>
+
+    </div>
+
+    <nav id="menuPrincipal">
+
+              <a href="login.html">
+            <button id="btnInicioSesion">
+                Iniciar Sesion
+            </button>
+        </a>
+
+        <a href="index.html">
+            <button id="btnInicio">
+                Inicio
+            </button>
+        </a>
+
+        <a href="crearArticulo.html">
+            <button id="btnCrearArticulo">
+                Crear Artículo
+            </button>
+        </a>
+
+        <a href="favoritos.html">
+            <button id="btnFavoritos">
+                Favoritos
+            </button>
+        </a>
+
+        <a href="perfil.html">
+            <button id="btnPerfil">
+                Mi Perfil
+            </button>
+        </a>
+
+        <button id="btnCerrarSesion">
+            Cerrar Sesión
+        </button>
+
+    </nav>
+
+</header>
+
+<div id="accesoDenegado"
+     style="display:none;">
+
+    <h2>
+        Acceso Denegado
+    </h2>
+
+    <p>
+        No tienes permisos para acceder a esta sección.
+    </p>
+
+</div>
+
+<main id="contenedorAdmin">
+
+    <section id="dashboardAdmin">
+
+        <h2 id="tituloDashboard">
+
+            Panel de Administración
+
+        </h2>
+
+        <p id="descripcionDashboard">
+
+            Administración general de usuarios y contenido.
+
+        </p>
+
+        <div id="estadisticasAdmin">
+
+            <div class="cardEstadistica">
+
+                <span
+                    class="numeroCard"
+                    id="totalUsuarios">
+
+                    0
+
+                </span>
+
+                <span class="textoCard">
+
+                    Usuarios
+
+                </span>
+
+            </div>
+
+            <div class="cardEstadistica">
+
+                <span
+                    class="numeroCard"
+                    id="totalArticulos">
+
+                    0
+
+                </span>
+
+                <span class="textoCard">
+
+                    Artículos
+
+                </span>
+
+            </div>
+
+            <div class="cardEstadistica">
+
+                <span
+                    class="numeroCard"
+                    id="totalComentarios">
+
+                    0
+
+                </span>
+
+                <span class="textoCard">
+
+                    Comentarios
+
+                </span>
+
+            </div>
+
+            <div class="cardEstadistica">
+
+                <span
+                    class="numeroCard"
+                    id="totalPendientes">
+
+                    0
+
+                </span>
+
+                <span class="textoCard">
+
+                    Pendientes
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="articulosPendientesSection">
+
+        <h2>
+
+            Artículos Pendientes de Revisión
+
+        </h2>
+
+        <div id="listaPendientes">
+
+            <!--
+            JS INSERTARÁ:
+
+            <div class="articuloPendiente">
+
+                <h3>
+                    Introducción a TIG
+                </h3>
+
+                <span class="estadoPendiente">
+                    Pendiente
+                </span>
+
+                <div class="accionesModeracion">
+
+                    <button class="btnAprobar">
+                        Aprobar
+                    </button>
+
+                    <button class="btnRechazar">
+                        Rechazar
+                    </button>
+
+                </div>
+
+            </div>
+            -->
+
+        </div>
+
+    </section>
+
+    <section id="usuariosSection">
+
+        <div id="usuariosHeader">
+
+            <h2>
+
+                Gestión de Usuarios
+
+            </h2>
+
+            <input
+                type="text"
+                id="buscarUsuario"
+                placeholder="Buscar usuario..."
+            >
+
+        </div>
+
+        <div id="tablaUsuariosContainer">
+
+            <table id="tablaUsuarios">
+
+                <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Correo</th>
+                        <th>Rol</th>
+                        <th>Acciones</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="usuariosBody">
+
+                    <!-- JS INSERTARÁ USUARIOS -->
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <section id="accionesRapidasSection">
+
+        <h2>
+
+            Acciones Administrativas
+
+        </h2>
+
+        <div id="accionesRapidas">
+
+            <button id="btnGestionUsuarios">
+
+                Gestionar Usuarios
+
+            </button>
+
+            <button id="btnGestionArticulos">
+
+                Gestionar Artículos
+
+            </button>
+
+            <button id="btnGestionCategorias">
+
+                Gestionar Categorías
+
+            </button>
+
+            <button id="btnReportes">
+
+                Reportes
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <div id="mensajeAdmin"></div>
+
+</main>
+
+<footer id="footerPrincipal">
+
+    <p>
+
+        WikiSoldadura © 2026
+
+    </p>
+
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/admin.js"></script>
+
+</body>
+</html>
